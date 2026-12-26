@@ -1,0 +1,14 @@
+{
+  "aktif": true,
+  "nama": "CV Umum - Jane Doe",
+  "passwords": [
+    "demo-jane-hr"
+  ],
+  "tampilkanCv": [
+    "cv-hr"
+  ],
+  "groups": [
+    "hr"
+  ],
+  "deskripsi": "Sample Creative Operations &amp; HR Support &bull; Lorem ipsum dolor sit amet, fokus pada komunikasi tim, dokumentasi, dan koordinasi proyek."
+}

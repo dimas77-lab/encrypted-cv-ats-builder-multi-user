@@ -1,0 +1,22 @@
+{
+  "pato": {
+    "id": "13FLQ3FNleD-AXj_wU-I4e7EGao_HCQsU",
+    "type": "image",
+    "driveType": "file"
+  },
+  "sample-drive-pdf": {
+    "id": "1Y1K5vFiKK8z63A6wXMRkjUvhAUUM7GO4",
+    "type": "embed_drive",
+    "driveType": "file"
+  },
+  "sample-drive-doc": {
+    "id": "1W6v5ldB1tS0bfg6muFFqBF9CK73G4clW",
+    "type": "document",
+    "driveType": "doc"
+  },
+  "drive-portfolio-folder": {
+    "id": "1KCiygU-1EHB56v9jfuBAxcIc7xp1uyul",
+    "type": "folder",
+    "driveType": "folder"
+  }
+}

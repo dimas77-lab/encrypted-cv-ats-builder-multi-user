@@ -1,0 +1,14 @@
+{
+  "aktif": true,
+  "nama": "CV UI/UX - Jane Doe",
+  "passwords": [
+    "demo-jane-it"
+  ],
+  "tampilkanCv": [
+    "cv-it"
+  ],
+  "groups": [
+    "design"
+  ],
+  "deskripsi": "Sample Product Designer &bull; Lorem ipsum dolor sit amet, consectetur adipiscing elit. Membangun design system, wireframe, dan riset pengguna."
+}

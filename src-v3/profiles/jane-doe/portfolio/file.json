@@ -1,0 +1,114 @@
+{
+  "folder": "sample-portfolio",
+  "perusahaan": {
+    "all": "Semua Perusahaan / Periode",
+    "gamma": "<span data-obf=\"co_gamma\"></span> (2023 &ndash; Sekarang)",
+    "delta": "<span data-obf=\"co_delta\"></span> (2020 &ndash; 2023)",
+    "personal_docs": "Berkas &amp; Sampel Google Drive"
+  },
+  "fungsi": {
+    "all": "Semua Fungsi Desain",
+    "design_sys": "&#127912; UI/UX &amp; Design System",
+    "research": "&#128202; Research &amp; Workflow",
+    "drive_embed": "&#128196; Case Study Google Drive",
+    "brand_ops": "&#128193; Brand &amp; Dokumentasi"
+  },
+  "items": [
+    {
+      "path": "sample1.png",
+      "title": "Sample 1 - UI Dashboard Design System (Jane)",
+      "ext": "png",
+      "domain": "gamma-ui.example.com",
+      "companyKey": "gamma",
+      "company": "PT Gamma Kreatif Contoh",
+      "fn": "design_sys",
+      "secureKey": "",
+      "isPasFoto": false,
+      "isObfuscatedName": false,
+      "groups": [
+        "design",
+        "hr"
+      ]
+    },
+    {
+      "path": "sample-folder/sample2.png",
+      "title": "Sample 2 - UX Research Flow (Subfolder)",
+      "ext": "png",
+      "domain": "delta-studio.example.com",
+      "companyKey": "delta",
+      "company": "PT Delta Studio Digital",
+      "fn": "research",
+      "secureKey": "",
+      "isPasFoto": false,
+      "isObfuscatedName": false,
+      "groups": [
+        "design",
+        "hr"
+      ]
+    },
+    {
+      "path": "Drive Sample PDF",
+      "title": "Sampel Dokumen PDF (Google Drive Embed)",
+      "ext": "pdf",
+      "domain": "drive.google.com",
+      "companyKey": "personal_docs",
+      "company": "Arsip Google Drive Jane Doe",
+      "fn": "drive_embed",
+      "secureKey": "sample-drive-pdf",
+      "isPasFoto": false,
+      "isObfuscatedName": false,
+      "groups": [
+        "design",
+        "hr"
+      ]
+    },
+    {
+      "path": "Drive Sample Docs",
+      "title": "Sampel Google Docs (Document Preview)",
+      "ext": "docx",
+      "domain": "docs.google.com",
+      "companyKey": "personal_docs",
+      "company": "Arsip Google Drive Jane Doe",
+      "fn": "drive_embed",
+      "secureKey": "sample-drive-doc",
+      "isPasFoto": false,
+      "isObfuscatedName": false,
+      "groups": [
+        "design",
+        "hr"
+      ]
+    },
+    {
+      "path": "Alternative Portfolio Folder",
+      "title": "Folder Alternative Portfolio (Google Drive)",
+      "ext": "folder",
+      "domain": "drive.google.com",
+      "companyKey": "personal_docs",
+      "company": "Arsip Google Drive Jane Doe",
+      "fn": "drive_embed",
+      "secureKey": "drive-portfolio-folder",
+      "isPasFoto": false,
+      "isObfuscatedName": false,
+      "groups": [
+        "design",
+        "hr"
+      ]
+    },
+    {
+      "path": "Pas Foto",
+      "title": "Pas Foto Jane Doe (Google Drive Image)",
+      "ext": "png",
+      "domain": "drive.google.com",
+      "companyKey": "personal_docs",
+      "company": "Arsip Google Drive Jane Doe",
+      "fn": "brand_ops",
+      "secureKey": "pato",
+      "isPasFoto": true,
+      "isObfuscatedName": false,
+      "groups": [
+        "design",
+        "hr"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "aktif": true,
+  "nama": "CV IT - John Doe",
+  "passwords": [
+    "demo-john-it"
+  ],
+  "tampilkanCv": [
+    "cv-it"
+  ],
+  "groups": [
+    "it"
+  ],
+  "deskripsi": "Sample Software Engineer &bull; Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+}

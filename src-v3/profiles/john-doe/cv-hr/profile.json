@@ -1,0 +1,14 @@
+{
+  "aktif": true,
+  "nama": "CV HR - John Doe",
+  "passwords": [
+    "demo-john-hr"
+  ],
+  "tampilkanCv": [
+    "cv-hr"
+  ],
+  "groups": [
+    "hr"
+  ],
+  "deskripsi": "Sample People Operations &amp; Generalist &bull; Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation."
+}

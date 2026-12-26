@@ -1,0 +1,114 @@
+{
+  "folder": "sample-portfolio",
+  "perusahaan": {
+    "all": "Semua Perusahaan / Periode",
+    "alpha": "<span data-obf=\"co_alpha\"></span> (2024 &ndash; Sekarang)",
+    "beta": "<span data-obf=\"co_beta\"></span> (2021 &ndash; 2024)",
+    "personal_docs": "Berkas &amp; Sampel Google Drive"
+  },
+  "fungsi": {
+    "all": "Semua Fungsi Sistem",
+    "web_ui": "&#128640; Web Dashboard &amp; UI Preview",
+    "workflow_doc": "&#128193; Dokumentasi &amp; Subfolder Asset",
+    "drive_embed": "&#128196; Pratinjau File Google Drive",
+    "hr_ops": "&#128101; People Ops &amp; Administrasi"
+  },
+  "items": [
+    {
+      "path": "sample1.png",
+      "title": "Sample 1 - Dashboard Overview (Lorem Ipsum)",
+      "ext": "png",
+      "domain": "alpha-sample.example.com",
+      "companyKey": "alpha",
+      "company": "PT Alpha Teknologi Contoh",
+      "fn": "web_ui",
+      "secureKey": "",
+      "isPasFoto": false,
+      "isObfuscatedName": false,
+      "groups": [
+        "it",
+        "hr"
+      ]
+    },
+    {
+      "path": "sample-folder/sample2.png",
+      "title": "Sample 2 - Subfolder Workflow Asset",
+      "ext": "png",
+      "domain": "beta-demo.example.com",
+      "companyKey": "beta",
+      "company": "PT Beta Solusi Digital",
+      "fn": "workflow_doc",
+      "secureKey": "",
+      "isPasFoto": false,
+      "isObfuscatedName": false,
+      "groups": [
+        "it",
+        "hr"
+      ]
+    },
+    {
+      "path": "Drive Sample PDF",
+      "title": "Sampel Dokumen PDF (Google Drive Embed)",
+      "ext": "pdf",
+      "domain": "drive.google.com",
+      "companyKey": "personal_docs",
+      "company": "Arsip Google Drive John Doe",
+      "fn": "drive_embed",
+      "secureKey": "sample-drive-pdf",
+      "isPasFoto": false,
+      "isObfuscatedName": false,
+      "groups": [
+        "it",
+        "hr"
+      ]
+    },
+    {
+      "path": "Drive Sample Docs",
+      "title": "Sampel Google Docs (Document Preview)",
+      "ext": "docx",
+      "domain": "docs.google.com",
+      "companyKey": "personal_docs",
+      "company": "Arsip Google Drive John Doe",
+      "fn": "drive_embed",
+      "secureKey": "sample-drive-doc",
+      "isPasFoto": false,
+      "isObfuscatedName": false,
+      "groups": [
+        "it",
+        "hr"
+      ]
+    },
+    {
+      "path": "Alternative Portfolio Folder",
+      "title": "Folder Alternative Portfolio (Google Drive)",
+      "ext": "folder",
+      "domain": "drive.google.com",
+      "companyKey": "personal_docs",
+      "company": "Arsip Google Drive John Doe",
+      "fn": "drive_embed",
+      "secureKey": "drive-portfolio-folder",
+      "isPasFoto": false,
+      "isObfuscatedName": false,
+      "groups": [
+        "it",
+        "hr"
+      ]
+    },
+    {
+      "path": "Pas Foto",
+      "title": "Pas Foto John Doe (Google Drive Image)",
+      "ext": "png",
+      "domain": "drive.google.com",
+      "companyKey": "personal_docs",
+      "company": "Arsip Google Drive John Doe",
+      "fn": "hr_ops",
+      "secureKey": "pato",
+      "isPasFoto": true,
+      "isObfuscatedName": false,
+      "groups": [
+        "it",
+        "hr"
+      ]
+    }
+  ]
+}
